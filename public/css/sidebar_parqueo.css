@@ -1,0 +1,95 @@
+/* Footer fijo para Cerrar sesión */
+:root {
+  --color-principal: #025792;
+  --color-verde: #4dae42;
+  --color-fondo: #f7fafd;
+  --color-hover: #e6f6ee;
+  --color-texto: #fff;
+}
+.sidebar-asistencias {
+  position: relative;
+  background: var(--color-principal);
+  color: var(--color-texto);
+}
+.sidebar-asistencias .sidebar-footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 0;
+  background: var(--color-principal);
+}
+.sidebar-asistencias .sidebar-footer .nav-link {
+  color: var(--color-principal);
+  background: #fff;
+  width: 100%;
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: bold;
+  padding: 16px 0;
+  margin: 0;
+  transition: background 0.2s, color 0.2s;
+}
+.sidebar-asistencias .sidebar-footer .nav-link .nav-icon {
+  display: none;
+  margin-right: 8px;
+  transition: color 0.2s;
+}
+.sidebar-asistencias .sidebar-footer .nav-link:hover {
+  background: var(--color-verde);
+  color: #fff;
+}
+.sidebar-asistencias .sidebar-footer .nav-link:hover .nav-icon {
+  display: inline-block;
+  color: #fff !important;
+}
+.sidebar-asistencias .user-panel {
+  border-bottom: 1px solid #fff;
+}
+.sidebar-asistencias .user-panel .info a {
+  color: #fff;
+}
+.sidebar-asistencias .user-panel .info div {
+  background: #fff;
+  color: var(--color-principal);
+}
+.sidebar-asistencias .nav-sidebar > .nav-item > .nav-link {
+  background: transparent;
+  color: var(--color-texto);
+  border-radius: 6px;
+  margin-bottom: 4px;
+  transition: background 0.2s, color 0.2s;
+}
+.sidebar-asistencias .nav-sidebar > .nav-item > .nav-link.active,
+.sidebar-asistencias .nav-sidebar > .nav-item > .nav-link:hover {
+  background: #fff;
+  color: var(--color-principal);
+}
+.sidebar-asistencias .nav-sidebar > .nav-item > .nav-link.active .nav-icon,
+.sidebar-asistencias .nav-sidebar > .nav-item > .nav-link:hover .nav-icon {
+  color: var(--color-principal) !important;
+}
+.sidebar-asistencias .nav-icon {
+  color: #fff;
+  transition: color 0.2s;
+}
+.sidebar-asistencias .nav-treeview .nav-link {
+  background: rgba(255,255,255,0.05);
+  color: #e0e6ed;
+}
+.sidebar-asistencias .nav-treeview .nav-link:hover {
+  background: #fff;
+  color: var(--color-principal);
+}
+.sidebar-asistencias .nav-treeview .nav-link:hover .nav-icon {
+  color: var(--color-principal) !important;
+}
+.sidebar-asistencias .brand-link {
+  background: var(--color-principal);
+  color: #fff;
+  font-weight: bold;
+  letter-spacing: 1px;
+}

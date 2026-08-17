@@ -1,0 +1,9 @@
+<!-- Main Footer -->
+<footer class="main-footer">
+    <strong>Copyright &copy; 2026 <a href="#">Sistema Gestión Parqueos</a>.</strong>
+    Todos los derechos reservados.
+    <div class="float-right d-none d-sm-inline-block">
+      <b>Version</b> 1.0.0
+    </div>
+  </footer>
+<!-- /.main-footer -->
